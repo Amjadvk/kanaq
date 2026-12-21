@@ -1,0 +1,132 @@
+{
+  "title": "Choose KanaQ's visual world",
+  "question": "One world, two themes you pinned: light is the open ledger page (editorial), dark is the closed book (premium). Keep the rolled direction, adopt an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "The Kanakku Book",
+      "kicker": "THE ROLL",
+      "lineage": "red cloth-bound bahi-khata / kanakku pusthakam account books",
+      "thesis": "Every bank SMS is written into the family account book: ruled, totalled, carried forward.",
+      "palette": ["#9E1B1B", "#F1EDE2", "#1C2240", "#E2452B"],
+      "materials": ["red bookcloth", "ruled ledger paper", "indigo fountain ink", "vermilion double rule"],
+      "viewport": "A ledger folio: period total double-ruled in vermilion, day numbers in the margin column, amounts in one fixed right column; dark theme is the closed oxblood book with lit vermilion rules.",
+      "risk": "Tips into costume if cloth and rules decorate instead of carrying state; the light page sits near the cream-and-serif default.",
+      "raised": [
+        {"from": "Emission-line rail", "raise": "State is carried by ruling, not colored badges: solid entry, dashed unsure parse, struck transfer/excluded, double-ruled total."},
+        {"from": "Ticket wallet", "raise": "Nothing is erased, it is struck through; and the book always shows what remains (balance, left this period)."},
+        {"from": "Developer console", "raise": "Destructive actions sit alone at the foot of a sheet, gated by a deliberate hold."},
+        {"from": "Transit diagram", "raise": "Each account and card owns one fixed ink, used identically in chips, margins and charts."},
+        {"from": "Labanotation", "raise": "The daily chart is a two-sided bahi: credits rise above the date spine, debits fall below, length exactly to scale."},
+        {"from": "Streaming wall", "raise": "Tapping a category lifts its entries in place while the rest of the folio dims."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "label": "The Passbook Printer",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Indian savings-bank passbooks and their dot-matrix printers",
+      "thesis": "Each SMS prints a new passbook line: Date, Particulars, Withdrawal, Deposit, Balance.",
+      "palette": ["#1F3B73", "#F4F3EE", "#2A2A2A", "#5B3F8C"],
+      "materials": ["dot-matrix print", "rubber bank stamp", "laminated passbook cover"],
+      "viewport": "A passbook page with a running balance column; the period total sits in a violet bank stamp at the top.",
+      "risk": "Familiar: reads as a bank statement, and it is where most runs in this category land."
+    },
+    {
+      "id": "challenger-emission-rail",
+      "label": "Emission-line Rail",
+      "verdict": "declined",
+      "lineage": "glass spectrograms on a light box",
+      "thesis": "Spends as hairline emission lines on one calibrated period rail.",
+      "palette": ["#2B2D31", "#E9E4D8", "#F2C14E", "#6FB7FF"],
+      "materials": ["charcoal continuum", "hairline spectra"],
+      "viewport": "One off-centre rail; each transaction a line whose height is its amount.",
+      "risk": "Foreign to a personal-finance glance; totals hide inside the rail.",
+      "case": "Fuses poorly: owners do not identify with spectrography and category totals lose clarity.",
+      "kept": "State as line form (solid, dashed, struck, doubled) instead of hue.",
+      "hero": "https://impeccable.style/worlds/cards/operate-c-emission-line-rail-hero.webp"
+    },
+    {
+      "id": "challenger-ticket-wallet",
+      "label": "Jet-age Ticket Wallet",
+      "verdict": "declined",
+      "lineage": "carbon-copy airline coupon books",
+      "thesis": "Each transaction a carbon coupon; void and used states stamp themselves.",
+      "palette": ["#1B2A52", "#C8312B", "#FFFFFF", "#5A3E7A"],
+      "materials": ["coupon stock", "carbon numerals", "VOID stamp"],
+      "viewport": "A coupon stack for the month with the remaining-balance stub on top.",
+      "risk": "Travel nostalgia with no tie to Indian money habits.",
+      "case": "Fuses poorly on identification; coupon-per-entry is slower to scan than a ledger line.",
+      "kept": "Nothing disappears, it cancels; the wallet always shows what remains.",
+      "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-jet-age-ticket-wallet-hero.webp"
+    },
+    {
+      "id": "challenger-transit",
+      "label": "Midnight Transit Diagram",
+      "verdict": "declined",
+      "lineage": "enamel metro maps",
+      "thesis": "Accounts as colored lines, transfers as interchanges.",
+      "palette": ["#13214A", "#F4F1EA", "#D6342C", "#E8A33B"],
+      "materials": ["midnight enamel", "porcelain station ticks"],
+      "viewport": "Seven account lines with today's spends as stations.",
+      "risk": "Charming for transfers, unclear for 'how much did I spend'.",
+      "case": "Loses both axes: spend totals do not map to a route network.",
+      "kept": "One fixed ink per account, identical everywhere.",
+      "hero": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-midnight-transit-diagram-hero.webp"
+    },
+    {
+      "id": "challenger-labanotation",
+      "label": "Labanotation Score",
+      "verdict": "declined",
+      "lineage": "dance notation staves",
+      "thesis": "A center staff with credits and debits mirrored on either side.",
+      "palette": ["#FFFFFF", "#111111", "#BDBDBD"],
+      "materials": ["score paper", "hatched symbol blocks"],
+      "viewport": "Time flows upward along a center staff.",
+      "risk": "Notation literacy nobody using KanaQ has.",
+      "case": "Loses both axes, though its bilateral staff matches the bahi's Jama/Naam sides.",
+      "kept": "Bilateral chart with exact-length bars.",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-labanotation-hero.webp"
+    },
+    {
+      "id": "challenger-console",
+      "label": "Dark Developer Console",
+      "verdict": "declined",
+      "lineage": "graphite IDE panels",
+      "thesis": "Hairline-seamed graphite panels with syntax accents for state.",
+      "palette": ["#16181D", "#2A2E36", "#7EE787", "#FF7B72"],
+      "materials": ["graphite", "hairline seams"],
+      "viewport": "Tiled panels: balances, categories, ledger.",
+      "risk": "Cold and generic for a personal money book.",
+      "case": "Loses both axes against a world the owner already knows.",
+      "kept": "Isolated, focus-gated destructive actions.",
+      "hero": "https://impeccable.style/worlds/cards/digital-design-canon-dark-first-developer-console-hero.webp"
+    },
+    {
+      "id": "challenger-streaming",
+      "label": "Streaming Title Wall",
+      "verdict": "declined",
+      "lineage": "OTT catalog rows",
+      "thesis": "Category rows that scroll sideways; the focused tile grows.",
+      "palette": ["#0D0D10", "#E50914", "#FFFFFF"],
+      "materials": ["poster tiles", "row dimming"],
+      "viewport": "Rows of category tiles with the focused one expanded.",
+      "risk": "Entertainment grammar on money reads frivolous.",
+      "case": "Loses both axes; tiles bury amounts.",
+      "kept": "Focus lifts the chosen item while the rest dims.",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-streaming-title-card-wall-hero.webp"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code"},
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "The Indian fintech app, executed impeccably.",
+    "palette": ["#0B0B0F", "#FFFFFF", "#7C5CFF"],
+    "materials": ["balance card", "category donut", "icon list"],
+    "viewport": "A big balance card, a category donut, and a list of transactions with colored category icons.",
+    "risk": "Indistinguishable from every other money app by design."
+  },
+  "steer": true
+}

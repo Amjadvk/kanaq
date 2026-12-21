@@ -1,0 +1,39 @@
+{
+  "name": "kanaq",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "npm run build && vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "db:migrate:local": "wrangler d1 migrations apply kanaq-db --local",
+    "db:migrate:remote": "XDG_CONFIG_HOME=\"$HOME/.config/kanaq-cloudflare\" wrangler d1 migrations apply kanaq-db --remote",
+    "deploy": "npm run build && XDG_CONFIG_HOME=\"$HOME/.config/kanaq-cloudflare\" wrangler deploy && XDG_CONFIG_HOME=\"$HOME/.config/kanaq-cloudflare\" wrangler d1 migrations apply kanaq-db --remote",
+    "cf-typegen": "wrangler types worker/worker-configuration.d.ts",
+    "cf:login": "XDG_CONFIG_HOME=\"$HOME/.config/kanaq-cloudflare\" wrangler login",
+    "cf:whoami": "XDG_CONFIG_HOME=\"$HOME/.config/kanaq-cloudflare\" wrangler whoami",
+    "tail": "XDG_CONFIG_HOME=\"$HOME/.config/kanaq-cloudflare\" wrangler tail"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-latin": "^5.3.0",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.0",
+    "hono": "^4.13.12",
+    "motion": "^14.0.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.62.5",
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.2",
+    "vitest": "^5.0.3",
+    "wrangler": "^4.147.0"
+  }
+}
